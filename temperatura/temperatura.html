@@ -1,0 +1,16 @@
+<div class="container">
+    <div class="row">
+        <label>Selecciona la temperatura</label>
+        <input type="number" placeholder="Escriba la temperatura" #inputTemperatur>
+
+        <button (click)="temperatur = +inputTemperatur.value; medirTemperatura(temperatur)">
+            Enviar
+        </button>
+    </div>
+
+    <div class="row">
+        <p *ngIf="temperatur !== undefined">
+            La temperatura es {{ temperatur }} y es: {{ mensaje }}
+        </p>
+    </div>
+</div>

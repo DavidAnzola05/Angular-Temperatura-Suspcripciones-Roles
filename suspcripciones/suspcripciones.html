@@ -1,0 +1,47 @@
+<div class="CONTAINER">
+    <div class="row">
+        <label for="gradeselect">Selectiona tu plan</label>
+        <select id="gradeselect" class="select-form" [(ngModel)]="Plan">
+            <option value="a">Basic</option>
+            <option value="b">Estandar</option>
+            <option value="c">Premium</option>
+        </select>
+    </div>
+    <div class="row">
+        <div [ngSwitch]="Plan">
+            <span *ngSwitchCase="'a'">
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">Plan Basic</h5>
+                        <h6 class="card-subtitle mb-2 text-body-secondary">Gratis</h6>
+                        <p class="card-text">Este plan es gratis y tiene un límite de 1 pantalla</p>
+                        <a href="#" class="btn btn-primary">Comprar</a>
+
+                    </div>
+                </div>
+            </span>
+            <span *ngSwitchCase="'b'">
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">Plan Standard</h5>
+                        <h6 class="card-subtitle mb-2 text-body-secondary">10 usd</h6>
+                        <p class="card-text">Tiene un límite de 10 pantallas</p>
+                        <a href="#" class="btn btn-primary">Comprar</a>
+
+                    </div>
+                </div>
+            </span>
+            <span *ngSwitchCase="'c'">
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">Plan Premium</h5>    
+                        <h6 class="card-subtitle mb-2 text-body-secondary">20 Usd</h6>
+                        <p class="card-text">No tiene límite de pantallas</p>
+                        <a href="#" class="btn btn-primary">Comprar</a>
+
+                    </div>
+                </div>
+            </span>
+        </div>
+    </div>
+</div>
